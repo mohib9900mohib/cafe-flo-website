@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Café Flo — French Fine Dining, Clifton Karachi</title>
+<meta name="description" content="Café Flo, Clifton Karachi. A little taste of France: French fine dining, garden terrace, signature steaks, seafood and desserts. Reserve a table, explore the menu and order online.">
+<meta property="og:title" content="Café Flo — French Fine Dining, Clifton Karachi">
+<meta property="og:description" content="A little taste of France in Clifton. Reserve, explore the menu, order online.">
+<meta property="og:image" content="assets/hero-poster.webp">
+<meta name="theme-color" content="#2a0f14">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%235b1220'/%3E%3Ctext x='32' y='43' font-family='Georgia' font-size='34' fill='%23e8c47c' text-anchor='middle'%3EF%3C/text%3E%3C/svg%3E">
+<style>
+:root{--bg:#1d0b10;--bg2:#2a0f14;--surface:#33141b;--surface2:#3d1a22;--ink:#f6ead8;--muted:#d8c3ab;--gold:#e8c47c;--gold2:#c99b4a;--green:#1e4634;--green2:#2c6b4f;--bordeaux:#7a1e2e;--terra:#c96f4a;--line:rgba(232,196,124,.25);--card:#2e1219;--shadow:0 18px 50px rgba(0,0,0,.45);--radius:18px}
+html[data-theme="light"]{--bg:#f7efe2;--bg2:#f1e4cf;--surface:#fffaf0;--surface2:#f3e7d2;--ink:#35131b;--muted:#6d4a3a;--gold:#9a6b1f;--gold2:#7c5413;--green:#1e4634;--green2:#2c6b4f;--bordeaux:#7a1e2e;--terra:#b85c38;--line:rgba(122,30,46,.22);--card:#fffaf0;--shadow:0 18px 44px rgba(90,40,20,.18)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:ui-sans-system,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;overflow-x:hidden}
+h1,h2,h3,.serif{font-family:Georgia,"Playfair Display","Times New Roman",serif;font-weight:600}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+img{max-width:100%;display:block}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.eyebrow{letter-spacing:.28em;text-transform:uppercase;font-size:.72rem;color:var(--gold);font-weight:700}
+.btn{display:inline-flex;align-items:center;gap:.5rem;border:1px solid var(--gold);background:linear-gradient(135deg,var(--bordeaux),#9c2b3f);color:#fff7e8;padding:.78rem 1.35rem;border-radius:999px;font-weight:700;transition:transform .25s,box-shadow .25s;box-shadow:0 8px 24px rgba(122,30,46,.35)}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line);box-shadow:none}
+.btn.green{background:linear-gradient(135deg,var(--green),var(--green2));border-color:var(--green2)}
+.btn.small{padding:.5rem .95rem;font-size:.9rem}
+.btn:disabled{opacity:.55;cursor:not-allowed;transform:none}
+#announce{background:var(--green);color:#f3e9d2;text-align:center;padding:.45rem 2.2rem;font-size:.86rem;position:relative}
+#announce button{position:absolute;right:.6rem;top:50%;transform:translateY(-50%);background:none;border:0;color:inherit;font-size:1rem}
+header{position:sticky;top:0;z-index:60;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.hbar{display:flex;align-items:center;gap:1rem;padding:.65rem 0}
+.logo{display:flex;align-items:center;gap:.65rem}
+.logoMark{width:44px;height:44px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#9c2b3f,var(--bordeaux) 65%);border:1px solid var(--gold);display:grid;place-items:center;font-family:Georgia,serif;font-size:1.45rem;color:var(--gold);animation:flicker 3.2s ease-in-out infinite}
+@keyframes flicker{0%,100%{box-shadow:0 0 0 rgba(232,196,124,0)}50%{box-shadow:0 0 18px rgba(232,196,124,.45)}}
+.logo b{font-family:Georgia,serif;font-size:1.35rem;letter-spacing:.02em}
+.logo small{display:block;color:var(--muted);font-size:.68rem;letter-spacing:.22em;text-transform:uppercase}
+nav.main{display:flex;gap:1.3rem;margin-left:auto;font-weight:600;font-size:.95rem}
+nav.main a:hover{color:var(--gold)}
+.hbtns{display:flex;gap:.45rem;margin-left:auto;align-items:center}
+nav.main+.hbtns{margin-left:0}
+.iconBtn{position:relative;background:var(--surface);border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:.5rem .85rem;font-weight:700;font-size:.88rem}
+.badge{position:absolute;top:-7px;right:-7px;background:var(--terra);color:#fff;border-radius:999px;min-width:20px;height:20px;display:grid;place-items:center;font-size:.72rem;padding:0 5px}
+.hero{position:relative;min-height:92svh;display:flex;align-items:center;overflow:hidden}
+.hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,5,9,.88) 0%,rgba(20,5,9,.62) 46%,rgba(20,5,9,.18) 78%),linear-gradient(0deg,var(--bg) 0%,transparent 26%)}
+.heroInner{position:relative;z-index:2;padding:5.5rem 0 4.5rem;max-width:640px;color:#f8eedd}
+.hero h1{font-size:clamp(2.6rem,6.2vw,4.6rem);line-height:1.04;margin:.7rem 0 1rem}
+.hero h1 em{color:var(--gold);font-style:italic}
+.hero p{font-size:1.12rem;color:#ecdcc2;max-width:34rem}
+.heroCtas{display:flex;gap:.7rem;flex-wrap:wrap;margin:1.6rem 0 1.2rem}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{border:1px solid rgba(232,196,124,.5);background:rgba(20,5,9,.45);color:#f3e5cb;border-radius:999px;padding:.38rem .8rem;font-size:.85rem;font-weight:600}
+.marquee{border-block:1px solid var(--line);background:var(--bg2);overflow:hidden;white-space:nowrap;padding:.7rem 0;font-family:Georgia,serif;font-style:italic;color:var(--gold)}
+.marquee span{display:inline-block;padding:0 1.4rem}
+section{padding:4.6rem 0}
+.secHead{max-width:720px;margin-bottom:2rem}
+.secHead h2{font-size:clamp(2rem,4vw,3rem);line-height:1.12;margin:.5rem 0}
+.secHead p{color:var(--muted)}
+.sigStage{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.arch{position:relative;border-radius:999px 999px 22px 22px;overflow:hidden;border:1px solid var(--gold);box-shadow:var(--shadow);aspect-ratio:4/4.6;background:var(--surface)}
+.arch img{width:100%;height:100%;object-fit:cover;transition:opacity .45s,transform .8s}
+.arch.swap img{opacity:.25;transform:scale(1.04)}
+.sigTag{position:absolute;left:50%;bottom:1rem;transform:translateX(-50%);background:rgba(20,5,9,.72);color:var(--gold);border:1px solid var(--line);padding:.35rem .9rem;border-radius:999px;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;white-space:nowrap}
+.sigInfo h3{font-size:clamp(1.9rem,3.4vw,2.7rem);line-height:1.15;margin:.4rem 0}
+.sigInfo p{color:var(--muted);max-width:30rem}
+.sigPrice{font-family:Georgia,serif;font-size:1.7rem;color:var(--gold);margin:1rem 0}
+.sigNav{display:flex;align-items:center;gap:.8rem;margin-top:1.4rem}
+.arrow{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:1.15rem}
+.dots{display:flex;gap:.4rem}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--line);border:0;padding:0}
+.dot.on{background:var(--gold);transform:scale(1.25)}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.gallery figure{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);position:relative;aspect-ratio:4/5}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .7s}
+.gallery figure:hover img{transform:scale(1.06)}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:1.6rem .9rem .8rem;background:linear-gradient(transparent,rgba(15,4,7,.85));color:#f6ead8;font-family:Georgia,serif;font-style:italic}
+.offers{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.offer{background:linear-gradient(150deg,var(--surface2),var(--card));border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow)}
+.offer .pct{font-family:Georgia,serif;font-size:2.4rem;color:var(--gold)}
+.offer p{color:var(--muted);font-size:.92rem}
+.menuTools{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1rem}
+.search{flex:1;min-width:210px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:.75rem 1.1rem;color:var(--ink);font:inherit}
+.tabs{display:flex;gap:.5rem;overflow-x:auto;padding-bottom:.5rem;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:0 0 auto;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:.55rem 1.05rem;font-weight:700}
+.tab.on{background:var(--bordeaux);color:#fff7e8;border-color:var(--gold)}
+.menuCount{color:var(--muted);font-size:.9rem;margin:.4rem 0 1rem}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;box-shadow:0 10px 28px rgba(0,0,0,.18)}
+.card .pic{aspect-ratio:4/3;overflow:hidden;cursor:pointer}
+.card .pic img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.card:hover .pic img{transform:scale(1.05)}
+.cardBody{padding:.95rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+.card h3{font-size:1.08rem;line-height:1.25}
+.card p{color:var(--muted);font-size:.88rem;flex:1}
+.priceRow{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+.price{font-family:Georgia,serif;color:var(--gold);font-size:1.12rem;font-weight:700}
+.cardBtns{display:flex;gap:.45rem}
+.cardBtns .btn{flex:1;justify-content:center;padding:.55rem .4rem;font-size:.86rem}
+.note{color:var(--muted);font-size:.86rem;margin-top:1rem}
+.reserveGrid{display:grid;grid-template-columns:.92fr 1.08fr;gap:2rem;align-items:start}
+.reserveCard{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:1.6rem;box-shadow:var(--shadow)}
+.formGrid{display:grid;grid-template-columns:1fr 1fr;gap:.85rem}
+.field{display:flex;flex-direction:column;gap:.3rem}
+.field.full{grid-column:1/-1}
+.field label{font-size:.82rem;font-weight:700;letter-spacing:.04em;color:var(--muted)}
+.field input,.field select,.field textarea{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.72rem .85rem;color:var(--ink);font:inherit;width:100%}
+.seg{display:flex;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:4px;gap:4px}
+.seg button{flex:1;border:0;background:transparent;color:var(--muted);border-radius:999px;padding:.5rem;font-weight:700}
+.seg button.on{background:var(--bordeaux);color:#fff7e8}
+.alert{display:none;border-radius:12px;padding:.75rem .95rem;font-size:.92rem;margin:.7rem 0}
+.alert.show{display:block}
+.alert.err{background:rgba(190,40,60,.16);border:1px solid rgba(220,80,100,.5)}
+.alert.ok{background:rgba(44,107,79,.2);border:1px solid var(--green2)}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.review{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.stars{color:var(--gold);letter-spacing:.15em}
+.review p{font-family:Georgia,serif;font-style:italic;margin:.6rem 0}
+.review small{color:var(--muted)}
+.visitGrid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.visitCard{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:1.7rem}
+.visitCard div{padding:.65rem 0;border-bottom:1px dashed var(--line)}
+.visitCard div:last-child{border:0}
+.visitCard b{color:var(--gold)}
+footer{border-top:1px solid var(--line);background:var(--bg2);padding:2.6rem 0 6.5rem;color:var(--muted)}
+.footGrid{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap}
+.scrim{position:fixed;inset:0;background:rgba(10,2,5,.62);z-index:70;opacity:0;pointer-events:none;transition:opacity .3s}
+.scrim.show{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;height:100dvh;width:min(430px,94vw);background:var(--bg2);z-index:80;transform:translateX(105%);transition:transform .38s cubic-bezier(.2,.8,.25,1);display:flex;flex-direction:column;border-left:1px solid var(--line)}
+.drawer.show{transform:none}
+.drawerHead{display:flex;align-items:center;justify-content:space-between;padding:1.1rem 1.3rem;border-bottom:1px solid var(--line)}
+.drawerBody{overflow-y:auto;padding:1.2rem 1.3rem;flex:1}
+.drawerFoot{padding:1.1rem 1.3rem;border-top:1px solid var(--line);display:grid;gap:.6rem}
+.x{background:var(--surface);border:1px solid var(--line);color:var(--ink);width:38px;height:38px;border-radius:50%;font-size:1rem}
+.sideLink{display:block;padding:.95rem .4rem;border-bottom:1px dashed var(--line);font-family:Georgia,serif;font-size:1.25rem}
+.cartItem{display:flex;gap:.8rem;padding:.8rem 0;border-bottom:1px dashed var(--line)}
+.cartItem img{width:64px;height:64px;object-fit:cover;border-radius:12px}
+.qty{display:inline-flex;align-items:center;gap:.55rem;border:1px solid var(--line);border-radius:999px;padding:.2rem .55rem}
+.qty button{background:none;border:0;color:var(--ink);font-size:1.05rem;width:24px}
+.totRow{display:flex;justify-content:space-between;padding:.3rem 0;color:var(--muted)}
+.totRow.grand{color:var(--ink);font-weight:800;font-size:1.08rem;border-top:1px solid var(--line);margin-top:.4rem;padding-top:.6rem}
+.modal{position:fixed;inset:0;z-index:85;display:none;place-items:center;padding:1rem;background:rgba(10,2,5,.66)}
+.modal.show{display:grid}
+.sheet{background:var(--bg2);border:1px solid var(--line);border-radius:22px;width:min(560px,96vw);max-height:92dvh;overflow-y:auto;padding:1.5rem;box-shadow:var(--shadow)}
+.sheet.wide{width:min(980px,97vw)}
+.sheet.center{text-align:center}
+.sheetHead{display:flex;justify-content:space-between;align-items:start;gap:1rem;margin-bottom:1rem}
+.omItem{display:flex;gap:1rem;align-items:center;margin-bottom:1rem}
+.omItem img{width:92px;height:92px;object-fit:cover;border-radius:16px}
+.timeline{display:flex;justify-content:space-between;margin:1.2rem 0;position:relative}
+.timeline::before{content:"";position:absolute;left:8%;right:8%;top:13px;height:2px;background:var(--line)}
+.tstep{position:relative;text-align:center;flex:1;font-size:.74rem;color:var(--muted)}
+.tstep i{display:block;width:26px;height:26px;margin:0 auto .35rem;border-radius:50%;background:var(--surface);border:2px solid var(--line);font-style:normal;line-height:22px}
+.tstep.done{color:var(--ink)}
+.tstep.done i{background:var(--green2);border-color:var(--gold);color:#fff}
+.orderCard{border:1px solid var(--line);border-radius:16px;padding:1rem;margin-bottom:.8rem;background:var(--card)}
+.pill{display:inline-block;border-radius:999px;padding:.2rem .7rem;font-size:.78rem;font-weight:800;border:1px solid var(--line)}
+.pill.new{background:rgba(232,196,124,.18);color:var(--gold)}
+.pill.preparing{background:rgba(201,111,74,.2);color:var(--terra)}
+.pill.onway{background:rgba(80,140,220,.18);color:#8ab6ee}
+.pill.delivered{background:rgba(44,107,79,.25);color:#7fd6a8}
+.pill.cancelled{background:rgba(190,40,60,.18);color:#ff9aa8}
+.adminTabs{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1rem}
+.adminTabs button{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:.55rem 1rem;font-weight:700}
+.adminTabs button.on{background:var(--green);color:#fff;border-color:var(--gold)}
+.adminRow{display:grid;grid-template-columns:64px 1.4fr 1.6fr .8fr auto;gap:.6rem;align-items:center;padding:.6rem 0;border-bottom:1px dashed var(--line)}
+.adminRow img{width:64px;height:52px;object-fit:cover;border-radius:10px}
+.adminRow input,.adminRow select,.adminRow textarea{background:var(--surface);border:1px solid var(--line);border-radius:9px;padding:.45rem .55rem;color:var(--ink);font:inherit;width:100%}
+.miniBtn{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:.42rem .8rem;font-weight:700;font-size:.85rem}
+.miniBtn.danger{color:#ff9aa8}
+#toast{position:fixed;left:50%;bottom:5.6rem;transform:translate(-50%,20px);background:#16070b;color:#f6ead8;border:1px solid var(--gold);border-radius:999px;padding:.75rem 1.25rem;z-index:120;opacity:0;pointer-events:none;transition:.3s;max-width:92vw;text-align:center}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#adminBanner{position:fixed;top:0;left:0;right:0;z-index:130;background:var(--bordeaux);color:#fff;text-align:center;padding:.8rem 3rem;font-weight:800;display:none}
+#adminBanner.show{display:block}
+.mobileBar{position:fixed;left:.7rem;right:.7rem;bottom:.7rem;z-index:65;display:none;gap:.5rem}
+.mobileBar .btn{flex:1;justify-content:center;padding:.85rem .4rem}
+body.editing [data-edit]{outline:2px dashed var(--gold);outline-offset:3px;border-radius:6px}
+#editBar{position:fixed;left:50%;bottom:5.4rem;transform:translateX(-50%);z-index:125;background:#16070b;color:#f6ead8;border:1px solid var(--gold);border-radius:999px;padding:.55rem .7rem;display:none;gap:.5rem;align-items:center;box-shadow:var(--shadow)}
+#editBar.show{display:flex}
+@media(max-width:900px){nav.main{display:none}.grid{grid-template-columns:repeat(3,1fr)}.offers,.reviews{grid-template-columns:1fr 1fr}.gallery{grid-template-columns:1fr 1fr}.sigStage,.reserveGrid,.visitGrid{grid-template-columns:1fr}.arch{max-width:430px;margin:0 auto;width:100%}}
+@media(max-width:620px){.grid{grid-template-columns:1fr 1fr;gap:.65rem}.cardBody{padding:.7rem}.card h3{font-size:.96rem}.card p{font-size:.8rem}.offers,.reviews{grid-template-columns:1fr}.formGrid{grid-template-columns:1fr}.hero{min-height:88svh}.heroInner{padding:4rem 0 5.5rem}.logo small{display:none}.iconBtn{padding:.45rem .6rem;font-size:.8rem}.mobileBar{display:flex}section{padding:3.2rem 0}.adminRow{grid-template-columns:52px 1fr;grid-auto-rows:auto}.sheet{padding:1.1rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="adminBanner" role="alert"></div>
+<div id="announce"><span id="announceText">Reservations recommended · Daily 12 PM – 12 AM · Clifton, Karachi</span><button id="announceClose" aria-label="Close announcement">✕</button></div>
+<header><div class="wrap hbar">
+<a class="logo" href="#top"><span class="logoMark">F</span><span><b>Café Flo</b><small>Clifton · Karachi</small></span></a>
+<nav class="main"><a href="#signatures">Signatures</a><a href="#menu">Menu</a><a href="#offers">Offers</a><a href="#reserve">Reserve</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></nav>
+<div class="hbtns">
+<button class="iconBtn" id="themeBtn" aria-label="Toggle light dark theme">☀️</button>
+<button class="iconBtn" id="trackBtn">Track</button>
+<button class="iconBtn" id="cartBtn">Cart<span class="badge" id="cartCount" hidden>0</span></button>
+<button class="iconBtn" id="menuBtn" aria-label="Open menu">☰</button>
+</div></div></header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+<img class="poster" src="assets/hero-poster.webp" alt="Café Flo garden terrace at dusk">
+<video id="heroVideo" autoplay muted loop playsinline poster="assets/hero-poster.webp" preload="metadata"><source src="assets/hero.mp4" type="video/mp4"></video>
+<div class="wrap"><div class="heroInner">
+<div class="eyebrow" data-edit="heroEyebrow">French fine dining · Clifton</div>
+<h1 data-edit="heroTitle">A little taste of <em>France</em>, with a lot of attitude.</h1>
+<p data-edit="heroSub">Candlelit tables, a leafy garden terrace, escargots, chateaubriand and that Sinful Pudding — Karachi's French classic, now with reservations and ordering in one tap.</p>
+<div class="heroCtas"><a class="btn" href="#reserve">Reserve a Table</a><a class="btn ghost" href="#menu" style="color:#f8eedd;border-color:rgba(232,196,124,.6)">Explore Menu</a><a class="btn ghost" href="tel:+922135830018" style="color:#f8eedd;border-color:rgba(232,196,124,.6)">Call (021) 35830018</a></div>
+<div class="chips"><span class="chip">★ 4.2 · 3,576 Google reviews</span><span class="chip">Daily 12 PM – 12 AM</span><span class="chip">Garden terrace · Valet parking</span></div>
+</div></div></section>
+
+<div class="marquee" aria-hidden="true"><span>Escargots de Bourgogne</span>·<span>Chateaubriand aux Morilles</span>·<span>Beef Carpaccio</span>·<span>Moroccan Chicken</span>·<span>Sinful Pudding</span>·<span>Crème Brûlée</span>·<span>Peach Iced Tea</span></div>
+
+<section id="signatures"><div class="wrap">
+<div class="secHead"><div class="eyebrow">Les signatures</div><h2 data-edit="sigTitle">The dishes Karachi dresses up for.</h2><p data-edit="sigSub">Flo's greatest hits — swipe through, then order or book the table they deserve.</p></div>
+<div class="sigStage">
+<div class="arch" id="sigArch"><img id="sigImg" src="assets/sig-carpaccio.webp" alt="Signature dish"><span class="sigTag" id="sigTag">Signature</span></div>
+<div class="sigInfo"><div class="eyebrow" id="sigCat">Starters</div><h3 id="sigName">Beef Carpaccio</h3><p id="sigDesc"></p><div class="sigPrice" id="sigPrice"></div>
+<div style="display:flex;gap:.6rem;flex-wrap:wrap"><button class="btn" id="sigOrder">Order This</button><button class="btn ghost" id="sigAdd">Add to Cart</button></div>
+<div class="sigNav"><button class="arrow" id="sigPrev" aria-label="Previous signature">‹</button><div class="dots" id="sigDots"></div><button class="arrow" id="sigNext" aria-label="Next signature">›</button></div>
+</div></div></div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<div class="secHead"><div class="eyebrow">L'ambiance</div><h2 data-edit="ambTitle">Terracotta walls. Garden lights. No hurry.</h2></div>
+<div class="gallery">
+<figure><img loading="lazy" src="assets/amb-garden.webp" alt="Garden terrace"><figcaption>The garden terrace</figcaption></figure>
+<figure><img loading="lazy" src="assets/amb-posters.webp" alt="Vintage French posters"><figcaption>Posters &amp; patina</figcaption></figure>
+<figure><img loading="lazy" src="assets/amb-table.webp" alt="White linen table with candles"><figcaption>Linen, candles, glass</figcaption></figure>
+<figure><img loading="lazy" src="assets/amb-monstera.webp" alt="Monstera leaves and warm lamps"><figcaption>Green, always green</figcaption></figure>
+</div></div></section>
+
+<section id="offers" style="padding-top:0"><div class="wrap">
+<div class="secHead"><div class="eyebrow">Offres</div><h2 data-edit="offerTitle">Bank offers, Flo style.</h2><p>Card offers are run by the banks — eligibility, caps and terms apply at the restaurant. Website checkout does not promise these discounts.</p></div>
+<div class="offers" id="offerGrid"></div>
+</div></section>
+
+<section id="menu" style="padding-top:0"><div class="wrap">
+<div class="secHead"><div class="eyebrow">La carte</div><h2 data-edit="menuTitle">The full menu, no squinting.</h2><p data-edit="menuSub">85 dishes across soups, salads, starters, pasta, seafood, meats, desserts and drinks. Order for delivery or pickup, or save your appetite for the terrace.</p></div>
+<div class="menuTools"><input class="search" id="search" type="search" placeholder="Search carpaccio, snapper, pudding…" aria-label="Search menu"></div>
+<div class="tabs" id="tabs"></div>
+<div class="menuCount" id="menuCount"></div>
+<div class="grid" id="menuGrid"></div>
+<p class="note">Prices shown are Café Flo's current listed menu prices and may change; taxes/service charges, if applicable, are confirmed by the restaurant. Please tell us about allergies when ordering.</p>
+</div></section>
+
+<section id="reserve" style="padding-top:0"><div class="wrap">
+<div class="reserveGrid">
+<div><div class="eyebrow">Réservations</div><h2 class="serif" style="font-size:clamp(2rem,4vw,3rem);line-height:1.12;margin:.5rem 0" data-edit="resTitle">Weekends fill fast. Flo knows it, now you do too.</h2>
+<p style="color:var(--muted)" data-edit="resSub">Send a reservation request and the restaurant confirms by phone. Garden terrace for romance, indoor dining for business — both come with candlelight.</p>
+<div class="chips" style="margin-top:1.2rem"><span class="chip" style="background:var(--surface);color:var(--ink)">Reservations required</span><span class="chip" style="background:var(--surface);color:var(--ink)">Outdoor seating</span><span class="chip" style="background:var(--surface);color:var(--ink)">Valet parking</span></div>
+<img loading="lazy" src="assets/amb-indoor.webp" alt="Candlelit indoor dining" style="border-radius:22px;margin-top:1.4rem;border:1px solid var(--line)">
+</div>
+<form class="reserveCard" id="reserveForm">
+<h3 class="serif" style="font-size:1.5rem;margin-bottom:1rem">Request a table</h3>
+<div class="alert" id="resAlert"></div>
+<div class="formGrid">
+<div class="field"><label for="resName">Your name</label><input id="resName" required autocomplete="name" placeholder="Full name"></div>
+<div class="field"><label for="resPhone">Phone / WhatsApp</label><input id="resPhone" required autocomplete="tel" placeholder="03xx-xxxxxxx"></div>
+<div class="field"><label for="resDate">Date</label><input id="resDate" type="date" required></div>
+<div class="field"><label for="resTime">Time</label><select id="resTime" required></select></div>
+<div class="field"><label for="resGuests">Guests</label><select id="resGuests"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9+</option></select></div>
+<div class="field"><label for="resArea">Seating</label><select id="resArea"><option>Garden terrace</option><option>Indoor dining</option><option>No preference</option></select></div>
+<div class="field full"><label for="resOccasion">Occasion (optional)</label><select id="resOccasion"><option value="">Just dinner</option><option>Birthday</option><option>Anniversary</option><option>Business lunch/dinner</option><option>Family gathering</option><option>Other celebration</option></select></div>
+<div class="field full"><label for="resNote">Notes (optional)</label><textarea id="resNote" rows="2" placeholder="Window seat, cake, allergies…"></textarea></div>
+</div>
+<button class="btn" type="submit" style="width:100%;justify-content:center;margin-top:1rem">Send Reservation Request</button>
+<p class="note">This sends a request, not a guaranteed booking. Café Flo confirms by phone. Prefer to talk? <a href="tel:+922135830018" style="color:var(--gold);font-weight:700">Call (021) 35830018</a>.</p>
+</form>
+</div></div></section>
+
+<section id="reviews" style="padding-top:0"><div class="wrap">
+<div class="secHead"><div class="eyebrow">Les avis</div><h2 data-edit="revTitle">Karachi has opinions. Flo survives them beautifully.</h2><p>★ 4.2 from 3,576 Google reviews · 4.8 on Foodpanda</p></div>
+<div class="reviews" id="reviewGrid"></div>
+</div></section>
+
+<section id="visit" style="padding-top:0"><div class="wrap"><div class="visitGrid">
+<div><div class="eyebrow">Nous trouver</div><h2 class="serif" style="font-size:clamp(2rem,4vw,3rem);line-height:1.12;margin:.5rem 0" data-edit="visitTitle">Hidden in Clifton, exactly where it should be.</h2>
+<p style="color:var(--muted)">“Hidden amongst the bustling streets of Karachi, is a little taste of France.” — Café Flo</p>
+<div style="display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.3rem"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Cafe+Flo+D82+26th+Street+Block+4+Clifton+Karachi">Get Directions</a><a class="btn ghost" target="_blank" rel="noopener" href="https://www.facebook.com/cafeflo/">Facebook</a><a class="btn ghost" target="_blank" rel="noopener" href="https://www.instagram.com/cafeflokhi">Instagram @cafeflokhi</a></div></div>
+<div class="visitCard">
+<div><b>Address</b><br>D82/1, 26th Street, Block 4, Clifton, Karachi 75500</div>
+<div><b>Hours</b><br>Daily 12:00 PM – 12:00 AM</div>
+<div><b>Phone</b><br><a href="tel:+922135830018">(021) 35830018</a> · <a href="tel:+922135877499">(021) 35877499</a></div>
+<div><b>Good to know</b><br>Reservations required · Outdoor seating · Valet parking · Vegan options</div>
+</div></div></div></section>
+</main>
+
+<footer><div class="wrap footGrid">
+<div><b class="serif" style="color:var(--ink);font-size:1.3rem">Café Flo</b><br>French fine dining · Clifton, Karachi<br><span style="font-size:.85rem">Demo website concept. Menu prices subject to confirmation by the restaurant.</span></div>
+<div><a href="#menu">Menu</a> · <a href="#reserve">Reserve</a> · <a href="#reviews">Reviews</a> · <a href="#visit">Visit</a><br><a href="tel:+922135830018">(021) 35830018</a></div>
+</div></footer>
+
+<div class="mobileBar"><a class="btn" href="#reserve">Reserve</a><a class="btn green" href="#menu">Menu &amp; Order</a></div>
+<div class="scrim" id="scrim"></div>
+
+<aside class="drawer" id="sidePanel" aria-label="Site menu"><div class="drawerHead"><b class="serif" style="font-size:1.3rem">Café Flo</b><button class="x" data-close>✕</button></div>
+<div class="drawerBody">
+<a class="sideLink" href="#signatures">Signatures</a><a class="sideLink" href="#menu">Full Menu</a><a class="sideLink" href="#offers">Offers</a><a class="sideLink" href="#reserve">Reserve a Table</a><a class="sideLink" href="#reviews">Reviews</a><a class="sideLink" href="#visit">Visit Us</a>
+<button class="btn ghost" id="adminLoginBtn" style="margin-top:1.4rem;width:100%;justify-content:center">Admin Login</button>
+</div></aside>
+
+<aside class="drawer" id="cartDrawer" aria-label="Cart"><div class="drawerHead"><b class="serif" style="font-size:1.3rem">Your Cart</b><button class="x" data-close>✕</button></div>
+<div class="drawerBody">
+<div class="seg" id="cartTypeSeg" style="margin-bottom:1rem"><button data-type="delivery" class="on">Delivery</button><button data-type="pickup">Pickup</button></div>
+<div class="alert" id="cartAlert"></div><div id="cartItems"></div>
+<div class="formGrid" style="margin-top:1rem">
+<div class="field"><label for="cartName">Name</label><input id="cartName" autocomplete="name"></div>
+<div class="field"><label for="cartPhone">Phone</label><input id="cartPhone" autocomplete="tel"></div>
+<div class="field full" id="cartAddressField"><label for="cartAddress">Delivery address</label><textarea id="cartAddress" rows="2"></textarea></div>
+<div class="field full"><label for="cartNote">Note (optional)</label><input id="cartNote" placeholder="Less spicy, extra sauce…"></div>
+</div></div>
+<div class="drawerFoot">
+<div><div class="totRow"><span>Items</span><span id="cartSubtotal">Rs 0</span></div><div class="totRow"><span>Delivery</span><span id="cartDelivery">Rs 0</span></div><div class="totRow grand"><span>Total</span><span id="cartTotal">Rs 0</span></div></div>
+<button class="btn" id="cartWebsiteOrder" style="justify-content:center">Place Website Order</button>
+<button class="btn green" id="cartWhatsAppOrder" style="justify-content:center">Order on WhatsApp</button>
+</div></aside>
+
+<div class="modal" id="orderModal" role="dialog" aria-label="Place order"><div class="sheet">
+<div class="sheetHead"><div><h3 class="serif" style="font-size:1.5rem" id="omTitle">Order</h3><small id="omSub" style="color:var(--muted)"></small></div><button class="x" data-close>✕</button></div>
+<div class="alert" id="omAlert"></div>
+<div class="omItem"><img id="omImg" alt=""><div><b id="omName"></b><div id="omDesc" style="color:var(--muted);font-size:.9rem"></div><div class="price" id="omUnit"></div></div></div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem"><span><b>Quantity</b></span><span class="qty"><button id="omMinus">−</button><b id="omQty">1</b><button id="omPlus">+</button></span></div>
+<div class="seg" id="omTypeSeg" style="margin-bottom:1rem"><button data-type="delivery" class="on">Delivery</button><button data-type="pickup">Pickup</button></div>
+<div class="formGrid">
+<div class="field"><label for="omNameF">Name</label><input id="omNameF" autocomplete="name"></div>
+<div class="field"><label for="omPhone">Phone</label><input id="omPhone" autocomplete="tel"></div>
+<div class="field full" id="omAddressField"><label for="omAddress">Delivery address</label><textarea id="omAddress" rows="2"></textarea></div>
+<div class="field full"><label for="omNote">Instructions (optional)</label><input id="omNote" placeholder="Doneness, allergies, less spicy…"></div>
+</div>
+<div style="margin:1rem 0"><div class="totRow"><span>Items</span><span id="omItemsTotal"></span></div><div class="totRow"><span>Delivery</span><span id="omDelivery"></span></div><div class="totRow grand"><span>Total</span><span id="omGrand"></span></div></div>
+<div style="display:grid;gap:.55rem"><button class="btn" id="omPlace" style="justify-content:center">Place Website Order</button><button class="btn green" id="omWhatsApp" style="justify-content:center">Order on WhatsApp</button><button class="btn ghost" id="omAddCart" style="justify-content:center">Add to Cart Instead</button></div>
+</div></div>
+
+<div class="modal" id="trackModal" role="dialog" aria-label="Track order"><div class="sheet">
+<div class="sheetHead"><h3 class="serif" style="font-size:1.5rem">Track Order</h3><button class="x" data-close>✕</button></div>
+<div id="trackList"></div><div id="trackDetail"></div>
+</div></div>
+
+<div class="modal" id="placedModal" role="dialog"><div class="sheet center">
+<div style="font-size:2.6rem">🍽️</div><h3 class="serif" style="font-size:1.7rem;margin:.4rem 0">Order placed, merci!</h3>
+<p id="placedText" style="color:var(--muted)"></p>
+<div style="display:grid;gap:.55rem;margin-top:1.2rem"><button class="btn" id="placedTrack" style="justify-content:center">Track My Order</button><button class="btn ghost" data-close style="justify-content:center">Place Another Order</button></div>
+</div></div>
+
+<div class="modal" id="cancelledModal" role="dialog" style="z-index:95"><div class="sheet center">
+<div style="font-size:2.6rem">🥀</div><h3 class="serif" style="font-size:1.7rem;margin:.4rem 0">Your order has been cancelled</h3>
+<p id="cancelledText" style="color:var(--muted)"></p>
+<div style="display:grid;gap:.55rem;margin-top:1.2rem"><button class="btn" data-close style="justify-content:center">Place Another Order</button><a class="btn ghost" href="tel:+922135830018" style="justify-content:center">Call Café Flo</a></div>
+</div></div>
+
+<div class="modal" id="enjoyModal" role="dialog" style="z-index:95"><div class="sheet center">
+<div style="font-size:2.6rem">✨</div><h3 class="serif" style="font-size:1.8rem;margin:.4rem 0">Enjoy your meal!</h3>
+<div class="stars" style="font-size:1.5rem">★★★★★</div>
+<p style="color:var(--muted);margin:.6rem 0 1rem">Loved it? A kind Google review helps Flo more than you know.</p>
+<div style="display:grid;gap:.55rem"><button class="btn" id="copyReviewBtn" style="justify-content:center">Copy Review &amp; Open Google</button><button class="btn ghost" data-close style="justify-content:center">Maybe Later</button></div>
+</div></div>
+
+<div class="modal" id="adminAuthModal" role="dialog" aria-label="Admin login" style="z-index:96"><div class="sheet">
+<div class="sheetHead"><h3 class="serif" style="font-size:1.5rem" id="authTitle">Admin Login</h3><button class="x" data-close>✕</button></div>
+<p id="authIntro" style="color:var(--muted);margin-bottom:1rem"></p>
+<div class="alert" id="authAlert"></div>
+<div class="formGrid">
+<div class="field full"><label for="authUser">Username</label><input id="authUser" autocomplete="username"></div>
+<div class="field full"><label for="authPass">Password</label><input id="authPass" type="password" autocomplete="current-password"></div>
+<div class="field full" id="authPass2Field" hidden><label for="authPass2">Confirm password</label><input id="authPass2" type="password" autocomplete="new-password"></div>
+</div>
+<button class="btn" id="authSubmit" style="width:100%;justify-content:center;margin-top:1rem">Login</button>
+</div></div>
+
+<div class="modal" id="adminModal" role="dialog" aria-label="Admin panel" style="z-index:94"><div class="sheet wide">
+<div class="sheetHead"><div><h3 class="serif" style="font-size:1.6rem">Café Flo Admin</h3><small style="color:var(--muted)">Orders, reservations, menu, deals &amp; settings</small></div><div style="display:flex;gap:.5rem"><button class="miniBtn" id="editToggleBtn">✏️ Edit Website</button><button class="miniBtn" id="adminLogoutBtn">Logout</button><button class="x" data-close>✕</button></div></div>
+<div class="adminTabs" id="adminTabs">
+<button data-tab="orders" class="on">Orders <span id="ordersBadge"></span></button>
+<button data-tab="reservations">Reservations <span id="resBadge"></span></button>
+<button data-tab="menu">Menu &amp; Prices</button>
+<button data-tab="deals">Deals</button>
+<button data-tab="settings">Settings</button>
+</div>
+<div id="adminBody"></div>
+</div></div>
+
+<div id="editBar"><span>✏️ Editing website text</span><button class="miniBtn" id="editSaveBtn">Save Changes</button><button class="miniBtn" id="editExitBtn">Exit</button></div>
+<div id="toast" role="status"></div>
+<script>
+"use strict";
+const SB_URL="https://aqhxcwhjnwmidukeksjr.supabase.co";
+const SB_KEY="sb_publishable_VEI0ATLeyTu_nMdMcezg4A_Nv9Eadz9";
+const DEFAULT_MENU=[{"id": "french-onion-soup", "cat": "Soups", "name": "French Onion Soup", "price": 1410, "desc": "Caramelised onions, rich beef broth, gratinéed cheese top.", "img": "assets/dish-01.webp"}, {"id": "clear-chicken-soup-with-mushroom-lemongrass", "cat": "Soups", "name": "Clear Chicken Soup with Mushroom & Lemongrass", "price": 1290, "desc": "Light chicken broth, mushroom and lemongrass.", "img": "assets/dish-02.webp"}, {"id": "tomato-basil-soup", "cat": "Soups", "name": "Tomato & Basil Soup", "price": 1190, "desc": "Slow tomatoes with fresh basil.", "img": "assets/dish-03.webp"}, {"id": "chicken-cream-soup", "cat": "Soups", "name": "Chicken Cream Soup", "price": 1280, "desc": "Silky cream soup with tender chicken.", "img": "assets/dish-04.webp"}, {"id": "mediterranean-salad", "cat": "Salads", "name": "Mediterranean Salad", "price": 1980, "desc": "Grilled chicken, feta, olives and crushed almonds.", "img": "assets/dish-05.webp"}, {"id": "crumbed-goat-cheese-salad", "cat": "Salads", "name": "Crumbed Goat Cheese Salad", "price": 2460, "desc": "Warm crumbed goat cheese, roasted peppers, walnuts, French vinaigrette.", "img": "assets/dish-06.webp"}, {"id": "peruvian-quinoa-arugula-salad", "cat": "Salads", "name": "Peruvian Quinoa & Arugula Salad", "price": 1810, "desc": "Quinoa, arugula, roasted beetroot, green beans, almonds.", "img": "assets/dish-07.webp"}, {"id": "arugula-roquefort", "cat": "Salads", "name": "Arugula & Roquefort", "price": 2040, "desc": "Rocket, Roquefort, mushrooms, caramelised walnuts, raspberry dressing.", "img": "assets/dish-08.webp"}, {"id": "prawn-cocktail", "cat": "Salads", "name": "Prawn Cocktail", "price": 1920, "desc": "Prawns in homemade mayo on shredded lettuce.", "img": "assets/dish-09.webp"}, {"id": "caesar-salad", "cat": "Salads", "name": "Caesar Salad", "price": 2010, "desc": "Grilled chicken, Parmesan, croutons, olive-oil dressing.", "img": "assets/dish-10.webp"}, {"id": "stuffed-mushroom-salad", "cat": "Salads", "name": "Stuffed Mushroom Salad", "price": 2390, "desc": "Mushrooms stuffed with sun-dried tomato, tarragon and fine herbs.", "img": "assets/dish-11.webp"}, {"id": "cafe-flo-house-salad", "cat": "Salads", "name": "Café Flo House Salad", "price": 1890, "desc": "Olives, sun-dried tomatoes, mushrooms, Parmesan, seasonal fruit.", "img": "assets/dish-12.webp"}, {"id": "prawn-tempura", "cat": "Starters", "name": "Prawn Tempura", "price": 2610, "desc": "Crisp golden-battered prawns.", "img": "assets/dish-13.webp"}, {"id": "charcoal-grilled-calamari", "cat": "Starters", "name": "Charcoal Grilled Calamari", "price": 2410, "desc": "Calamari skewers, lemon-garlic and olive oil.", "img": "assets/dish-14.webp"}, {"id": "chicken-mushroom-cr-pe", "cat": "Starters", "name": "Chicken & Mushroom Crêpe", "price": 2210, "desc": "French crêpe, classic chicken and mushroom filling.", "img": "assets/dish-15.webp"}, {"id": "fried-calamari-prawns", "cat": "Starters", "name": "Fried Calamari & Prawns", "price": 2610, "desc": "Crumbed calamari and prawns, tartare sauce.", "img": "assets/dish-16.webp"}, {"id": "beef-tataki", "cat": "Starters", "name": "Beef Tataki", "price": 2110, "desc": "Thin undercut slices, lightly seared and marinated.", "img": "assets/dish-17.webp"}, {"id": "burgundy-snails", "cat": "Starters", "name": "Burgundy Snails", "price": 2890, "desc": "Escargots de Bourgogne, garlic and parsley butter.", "img": "assets/dish-18.webp"}, {"id": "beef-carpaccio", "cat": "Starters", "name": "Beef Carpaccio", "price": 2190, "desc": "The house classic. No introduction needed.", "img": "assets/dish-19.webp"}, {"id": "penne-alfredo-chicken", "cat": "Pasta", "name": "Penne Alfredo (Chicken)", "price": 3360, "desc": "Penne, seasoned chicken, butter-Parmesan cream.", "img": "assets/dish-20.webp"}, {"id": "flo-classic-penne-chicken", "cat": "Pasta", "name": "Flo Classic Penne (Chicken)", "price": 3360, "desc": "Arrabbiata-style penne with chicken.", "img": "assets/dish-21.webp"}, {"id": "homemade-double-ravioli", "cat": "Pasta", "name": "Homemade Double Ravioli", "price": 2750, "desc": "Herbed ricotta, Parmesan, sun-dried tomatoes, walnuts, butter-basil sauce.", "img": "assets/dish-22.webp"}, {"id": "flo-classic-penne-plain", "cat": "Pasta", "name": "Flo Classic Penne (Plain)", "price": 2810, "desc": "Sun-dried tomatoes, mushrooms, olives, Parmesan.", "img": "assets/dish-23.webp"}, {"id": "angel-hair-pasta-with-crab", "cat": "Pasta", "name": "Angel Hair Pasta with Crab", "price": 3790, "desc": "Fresh crab, garlic, chillied olive oil.", "img": "assets/dish-24.webp"}, {"id": "penne-alfredo-plain", "cat": "Pasta", "name": "Penne Alfredo (Plain)", "price": 2810, "desc": "Fresh penne in rich butter-Parmesan sauce.", "img": "assets/dish-25.webp"}, {"id": "miso-black-cod", "cat": "Seafood & Shellfish", "name": "Miso Black Cod", "price": 8210, "desc": "Buttery miso-marinated black cod.", "img": "assets/dish-26.webp"}, {"id": "king-scallops", "cat": "Seafood & Shellfish", "name": "King Scallops", "price": 6850, "desc": "Seared king scallops, light and full of flavour.", "img": "assets/dish-27.webp"}, {"id": "grilled-salmon-dill-sauce", "cat": "Seafood & Shellfish", "name": "Grilled Salmon Dill Sauce", "price": 6980, "desc": "Rich grilled salmon with dill sauce.", "img": "assets/dish-28.webp"}, {"id": "seabass-beurre-blanc", "cat": "Seafood & Shellfish", "name": "Seabass Beurre Blanc", "price": 9810, "desc": "Grilled seabass, beurre blanc.", "img": "assets/dish-29.webp"}, {"id": "red-snapper-with-shrimps-calamari", "cat": "Seafood & Shellfish", "name": "Red Snapper with Shrimps & Calamari", "price": 3790, "desc": "Snapper fillet, sautéed calamari and prawns, parsley-garlic butter.", "img": "assets/dish-30.webp"}, {"id": "red-snapper-with-red-chillies", "cat": "Seafood & Shellfish", "name": "Red Snapper with Red Chillies", "price": 3490, "desc": "Snapper on slow-roasted red chillies, pesto sauce.", "img": "assets/dish-31.webp"}, {"id": "charcoal-baby-snapper", "cat": "Seafood & Shellfish", "name": "Charcoal Baby Snapper", "price": 3780, "desc": "Charcoal-grilled snapper, wilted cherry tomatoes, garlic butter.", "img": "assets/dish-32.webp"}, {"id": "poisson-papillote", "cat": "Seafood & Shellfish", "name": "Poisson Papillote", "price": 3490, "desc": "Snapper baked in foil, green onion, ginger, soya.", "img": "assets/dish-33.webp"}, {"id": "wasabi-prawns", "cat": "Seafood & Shellfish", "name": "Wasabi Prawns", "price": 3790, "desc": "Wasabi-ginger prawns, red Thai chillies, garlic rice.", "img": "assets/dish-34.webp"}, {"id": "tenderloin-steak", "cat": "Meats & Chicken", "name": "Tenderloin Steak", "price": 14700, "desc": "Imported steak, cooked to your liking.", "img": "assets/dish-35.webp"}, {"id": "certified-rib-eye", "cat": "Meats & Chicken", "name": "Certified Rib Eye", "price": 16890, "desc": "Imported certified rib eye.", "img": "assets/dish-36.webp"}, {"id": "chicken-tarragon", "cat": "Meats & Chicken", "name": "Chicken Tarragon", "price": 3480, "desc": "Grilled chicken breast, tarragon sauce.", "img": "assets/dish-37.webp"}, {"id": "chateaubriand-with-morels", "cat": "Meats & Chicken", "name": "Chateaubriand with Morels", "price": 4510, "desc": "Prime beef filet, wild morels sauce.", "img": "assets/dish-38.webp"}, {"id": "flo-barbeque-undercut", "cat": "Meats & Chicken", "name": "Flo Barbeque Undercut", "price": 3910, "desc": "Classic BBQ undercut, caramelised onion marmalade, béarnaise.", "img": "assets/dish-39.webp"}, {"id": "chicken-paupiettes", "cat": "Meats & Chicken", "name": "Chicken Paupiettes", "price": 3410, "desc": "Chicken stuffed with turkey bacon, mushrooms, cheddar, spinach.", "img": "assets/dish-40.webp"}, {"id": "chicken-tuscan", "cat": "Meats & Chicken", "name": "Chicken Tuscan", "price": 3490, "desc": "Pan-seared chicken, sun-dried tomato cream, basil, Parmesan.", "img": "assets/dish-41.webp"}, {"id": "moroccan-chicken", "cat": "Meats & Chicken", "name": "Moroccan Chicken", "price": 3470, "desc": "Grilled chicken, Moroccan herbs, garlic rice.", "img": "assets/dish-42.webp"}, {"id": "chicken-with-morels", "cat": "Meats & Chicken", "name": "Chicken with Morels", "price": 4390, "desc": "Grilled chicken breast, Flo wild morels sauce.", "img": "assets/dish-43.webp"}, {"id": "chicken-a-la-kiev", "cat": "Meats & Chicken", "name": "Chicken à la Kiev", "price": 3460, "desc": "Crumbed chicken, herbed butter, braised leeks.", "img": "assets/dish-44.webp"}, {"id": "parmesan-chicken", "cat": "Meats & Chicken", "name": "Parmesan Chicken", "price": 3410, "desc": "Pan-fried crusted chicken, creamy basil sauce.", "img": "assets/dish-45.webp"}, {"id": "lemon-meringue-tart", "cat": "Desserts", "name": "Lemon Meringue Tart", "price": 1590, "desc": "Pastry shell, bright lemon filling, meringue.", "img": "assets/dish-46.webp"}, {"id": "creme-br-lee", "cat": "Desserts", "name": "Crème Brûlée", "price": 1450, "desc": "Rich custard, caramelised sugar top.", "img": "assets/dish-47.webp"}, {"id": "profiteroles", "cat": "Desserts", "name": "Profiteroles", "price": 1590, "desc": "Choux pastry, whipped cream, chocolate.", "img": "assets/dish-48.webp"}, {"id": "tiramisu", "cat": "Desserts", "name": "Tiramisu", "price": 1350, "desc": "Coffee-soaked layers, mascarpone cream.", "img": "assets/dish-49.webp"}, {"id": "chocolate-orange-cake", "cat": "Desserts", "name": "Chocolate Orange Cake", "price": 1390, "desc": "Dark chocolate with orange.", "img": "assets/dish-50.webp"}, {"id": "sinful-pudding", "cat": "Desserts", "name": "Sinful Pudding", "price": 1590, "desc": "Flo's famous bread pudding.", "img": "assets/dish-51.webp"}, {"id": "apple-crumble", "cat": "Desserts", "name": "Apple Crumble", "price": 1490, "desc": "Baked apples, golden crumble.", "img": "assets/dish-52.webp"}, {"id": "pavlova-meringue-with-berries", "cat": "Desserts", "name": "Pavlova Meringue with Berries", "price": 1590, "desc": "Crisp meringue, cream, berries.", "img": "assets/dish-53.webp"}, {"id": "chocolate-fondant", "cat": "Desserts", "name": "Chocolate Fondant", "price": 1690, "desc": "Warm fondant, molten centre.", "img": "assets/dish-54.webp"}, {"id": "lime-sorbet", "cat": "Desserts", "name": "Lime Sorbet", "price": 1120, "desc": "Clean, sharp lime sorbet.", "img": "assets/dish-55.webp"}, {"id": "ny-cheesecake", "cat": "Desserts", "name": "NY Cheesecake", "price": 1610, "desc": "Baked New York cheesecake.", "img": "assets/dish-56.webp"}, {"id": "freshly-baked-apple-tart", "cat": "Desserts", "name": "Freshly Baked Apple Tart", "price": 1590, "desc": "Flo's apple tart, baked fresh.", "img": "assets/dish-57.webp"}, {"id": "chocolate-cr-pe-with-vanilla-ice-cream", "cat": "Desserts", "name": "Chocolate Crêpe with Vanilla Ice Cream", "price": 1590, "desc": "Warm chocolate crêpe, vanilla ice cream.", "img": "assets/dish-58.webp"}, {"id": "homemade-gelato", "cat": "Desserts", "name": "Homemade Gelato", "price": 930, "desc": "House-made gelato.", "img": "assets/dish-59.webp"}, {"id": "chocolate-mousse", "cat": "Desserts", "name": "Chocolate Mousse", "price": 1740, "desc": "Flo's chocolate mousse.", "img": "assets/dish-60.webp"}, {"id": "pepsi-can", "cat": "Beverages", "name": "Pepsi Can", "price": 310, "desc": "Chilled can.", "img": "assets/dish-61.webp"}, {"id": "7up-can", "cat": "Beverages", "name": "7UP Can", "price": 310, "desc": "Chilled can.", "img": "assets/dish-62.webp"}, {"id": "7up-zero", "cat": "Beverages", "name": "7UP Zero", "price": 310, "desc": "Chilled can.", "img": "assets/dish-63.webp"}, {"id": "fresh-lime-with-7up", "cat": "Beverages", "name": "Fresh Lime with 7UP", "price": 370, "desc": "Fresh lime, 7UP.", "img": "assets/dish-64.webp"}, {"id": "fresh-lime-zero-7up", "cat": "Beverages", "name": "Fresh Lime Zero 7UP", "price": 370, "desc": "Fresh lime, 7UP Zero.", "img": "assets/dish-65.webp"}, {"id": "soda-can", "cat": "Beverages", "name": "Soda Can", "price": 710, "desc": "Soda water can.", "img": "assets/dish-66.webp"}, {"id": "fresh-lime-with-soda", "cat": "Beverages", "name": "Fresh Lime with Soda", "price": 770, "desc": "Fresh lime, soda.", "img": "assets/dish-67.webp"}, {"id": "tonic-water", "cat": "Beverages", "name": "Tonic Water", "price": 680, "desc": "Italian tonic water.", "img": "assets/dish-68.webp"}, {"id": "aquafina-water-small", "cat": "Beverages", "name": "Aquafina Water Small", "price": 230, "desc": "Small bottle.", "img": "assets/dish-69.webp"}, {"id": "aquafina-water-large", "cat": "Beverages", "name": "Aquafina Water Large", "price": 320, "desc": "Large bottle.", "img": "assets/dish-70.webp"}, {"id": "perrier-bottle-750ml", "cat": "Beverages", "name": "Perrier Bottle 750ml", "price": 1390, "desc": "Sparkling water, 750ml.", "img": "assets/dish-71.webp"}, {"id": "iced-tea", "cat": "Mocktails & Shakes", "name": "Iced Tea", "price": 750, "desc": "Lemon iced tea.", "img": "assets/dish-72.webp"}, {"id": "peach-iced-tea", "cat": "Mocktails & Shakes", "name": "Peach Iced Tea", "price": 750, "desc": "Peach iced tea.", "img": "assets/dish-73.webp"}, {"id": "mint-lagoon", "cat": "Mocktails & Shakes", "name": "Mint Lagoon", "price": 750, "desc": "Mint and citrus, properly refreshing.", "img": "assets/dish-74.webp"}, {"id": "coffee-milkshake", "cat": "Mocktails & Shakes", "name": "Coffee Milkshake", "price": 810, "desc": "Blended coffee shake.", "img": "assets/dish-75.webp"}, {"id": "chocolate-milkshake", "cat": "Mocktails & Shakes", "name": "Chocolate Milkshake", "price": 810, "desc": "Blended chocolate shake.", "img": "assets/dish-76.webp"}, {"id": "pina-colada", "cat": "Mocktails & Shakes", "name": "Piña Colada", "price": 790, "desc": "Pineapple and creamy coconut.", "img": "assets/dish-77.webp"}, {"id": "lipton-tea", "cat": "Tea & Coffee", "name": "Lipton Tea", "price": 450, "desc": "Classic tea.", "img": "assets/dish-78.webp"}, {"id": "green-tea", "cat": "Tea & Coffee", "name": "Green Tea", "price": 450, "desc": "Light green tea.", "img": "assets/dish-79.webp"}, {"id": "americano", "cat": "Tea & Coffee", "name": "Americano", "price": 620, "desc": "Espresso and hot water.", "img": "assets/dish-80.webp"}, {"id": "double-espresso", "cat": "Tea & Coffee", "name": "Double Espresso", "price": 640, "desc": "Double shot.", "img": "assets/dish-81.webp"}, {"id": "cappuccino", "cat": "Tea & Coffee", "name": "Cappuccino", "price": 690, "desc": "Espresso, steamed milk, foam.", "img": "assets/dish-82.webp"}, {"id": "latte", "cat": "Tea & Coffee", "name": "Latte", "price": 690, "desc": "Espresso, silky milk.", "img": "assets/dish-83.webp"}, {"id": "cafe-mocha", "cat": "Tea & Coffee", "name": "Café Mocha", "price": 790, "desc": "Espresso, chocolate, milk.", "img": "assets/dish-84.webp"}, {"id": "macchiato", "cat": "Tea & Coffee", "name": "Macchiato", "price": 670, "desc": "Espresso marked with foam.", "img": "assets/dish-85.webp"}];
+const DEFAULT_DEALS=[
+ {id:"faysal",title:"Faysal Bank",pct:"Up to 50% off",text:"For eligible Faysal Bank / Mastercard holders. Valid through 31 Dec 2026 per bank posts; terms and caps apply."},
+ {id:"ubl",title:"UBL Cards",pct:"Up to 40% off",text:"With select UBL / former Silkbank cards per bank posts. Eligibility and terms apply at the restaurant."},
+ {id:"meezan",title:"Meezan Bank",pct:"30% off",text:"With Meezan Mastercard World Debit Card per bank post. Terms and caps apply."}];
+const REVIEWS=[
+ {text:"I had French guests, they loved the food and the ambiance.",name:"Shahid Arif",src:"Google · a week ago · ★★★★★"},
+ {text:"The place is nicely designed, service is efficient and friendly, a wide menu, great dishes. You'd better reserve a table.",name:"Karim K",src:"Tripadvisor · Jan 2025"},
+ {text:"The terrace is simply beautiful, good service and the quality of the food and serving is superb. I strongly recommend the tuna tartar and the apple tart.",name:"AHICAR01",src:"Tripadvisor · Feb 2020"},
+ {text:"The sinful pudding is absolutely brilliant. Every bite was comforting and indulgent.",name:"Wagma",src:"Foodpanda · Aug 2026"},
+ {text:"Best French fine dining restaurant…",name:"Muhammad Usman Tariq",src:"Google · 2 weeks ago"},
+ {text:"Packed on weekends so make a prior reservation.",name:"Ali M",src:"Tripadvisor · Nov 2019"}];
+const SIGNATURES=[
+ {id:"beef-carpaccio",tag:"The Classic",img:"assets/sig-carpaccio.webp"},
+ {id:"chateaubriand-with-morels",tag:"Prime Filet",img:"assets/sig-steak.webp"},
+ {id:"red-snapper-with-shrimps-calamari",tag:"From the Sea",img:"assets/sig-snapper.webp"},
+ {id:"burgundy-snails",tag:"Très Français"},
+ {id:"moroccan-chicken",tag:"House Favourite"},
+ {id:"sinful-pudding",tag:"The Famous One",img:"assets/sig-pudding.webp"}];
+let MENU=JSON.parse(JSON.stringify(DEFAULT_MENU));
+let DEALS=JSON.parse(JSON.stringify(DEFAULT_DEALS));
+let SETTINGS={deliveryMinutes:45,deliveryCharge:250,minOrder:0,open:true,announcement:"Reservations recommended · Daily 12 PM – 12 AM · Clifton, Karachi",whatsapp:""};
+let CONTENT={};
+let ORDERS=[],RESERVATIONS=[];
+let activeCat="All",searchQ="",cartType="delivery",omType="delivery",omItem=null,omQty=1,sigIdx=0,sigTimer=null;
+let adminTab="orders",adminTimer=null,knownOrderIds=null,knownResIds=null,trackTimer=null;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const rs=n=>"Rs "+Number(n||0).toLocaleString("en-PK");
+const clone=o=>JSON.parse(JSON.stringify(o));
+function toast(msg){const t=$("toast");t.textContent=msg;t.classList.add("show");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("show"),3400)}
+function showAlert(id,msg,ok){const a=$(id);a.textContent=msg;a.className="alert show "+(ok?"ok":"err")}
+function hideAlert(id){$(id).className="alert"}
+/* ---------- server storage (quota-safe: capped arrays, slow polling) ---------- */
+function sbFetch(path,opts){opts=opts||{};opts.headers=Object.assign({apikey:SB_KEY,Authorization:"Bearer "+SB_KEY,"Content-Type":"application/json"},opts.headers||{});return fetch(SB_URL+"/rest/v1/cafe_kv"+path,opts).then(r=>{if(!r.ok)throw new Error(r.status);return r.status===204?null:r.json()})}
+function sbGet(key){return sbFetch("?key=eq."+encodeURIComponent(key)+"&select=value").then(rows=>rows&&rows[0]?rows[0].value:null).catch(()=>null)}
+function sbSet(key,value){return sbFetch("",{method:"POST",headers:{Prefer:"resolution=merge-duplicates"},body:JSON.stringify({key:key,value:value,updated_at:new Date().toISOString()})}).catch(()=>null)}
+function pullConfig(){return Promise.all([sbGet("settings"),sbGet("menu"),sbGet("deals"),sbGet("content")]).then(([s,m,d,c])=>{
+ if(s)SETTINGS=Object.assign(SETTINGS,s);
+ if(Array.isArray(m)&&m.length)MENU=m;
+ if(Array.isArray(d)&&d.length)DEALS=d;
+ if(c)CONTENT=c;
+ applySettings();applyContent();renderTabs();renderMenu();renderDeals();renderSig(false);
+})}
+function applySettings(){$("announceText").textContent=SETTINGS.announcement||"";$("announce").style.display=SETTINGS.announcement?"block":"none";renderCartTotals()}
+function applyContent(){document.querySelectorAll("[data-edit]").forEach(el=>{const k=el.getAttribute("data-edit");if(CONTENT[k])el.textContent=CONTENT[k]})}
+/* ---------- theme ---------- */
+function setTheme(t){document.documentElement.setAttribute("data-theme",t);$("themeBtn").textContent=t==="dark"?"☀️":"🌙";try{localStorage.setItem("cf-theme",t)}catch(e){}}
+$("themeBtn").onclick=()=>setTheme(document.documentElement.getAttribute("data-theme")==="dark"?"light":"dark");
+try{setTheme(localStorage.getItem("cf-theme")||"dark")}catch(e){setTheme("dark")}
+$("announceClose").onclick=()=>$("announce").style.display="none";
+/* ---------- drawers & modals ---------- */
+function openDrawer(id){closeAll();$(id).classList.add("show");$("scrim").classList.add("show");document.body.style.overflow="hidden"}
+function openModal(id){$(id).classList.add("show");document.body.style.overflow="hidden"}
+function closeAll(){document.querySelectorAll(".drawer.show,.modal.show").forEach(el=>el.classList.remove("show"));$("scrim").classList.remove("show");document.body.style.overflow="";stopAdminPolling();if(trackTimer){clearInterval(trackTimer);trackTimer=null}}
+$("scrim").onclick=closeAll;
+document.querySelectorAll("[data-close]").forEach(b=>b.onclick=closeAll);
+document.querySelectorAll(".modal").forEach(m=>m.addEventListener("click",e=>{if(e.target===m)closeAll()}));
+$("menuBtn").onclick=()=>openDrawer("sidePanel");
+document.querySelectorAll("#sidePanel a").forEach(a=>a.onclick=closeAll);
+$("cartBtn").onclick=()=>{renderCart();openDrawer("cartDrawer")};
+$("trackBtn").onclick=()=>{openModal("trackModal");renderTrack();if(trackTimer)clearInterval(trackTimer);trackTimer=setInterval(()=>{if($("trackModal").classList.contains("show"))renderTrack(true)},15000)};
+/* ---------- signatures ---------- */
+function sigItem(){const s=SIGNATURES[sigIdx];const item=MENU.find(m=>m.id===s.id)||MENU[0];return{s:s,item:item}}
+function renderSig(animate=true){const{s,item}=sigItem();if(!item)return;
+ const arch=$("sigArch");if(animate)arch.classList.add("swap");
+ setTimeout(()=>{$("sigImg").src=s.img||item.img;$("sigImg").alt=item.name;$("sigTag").textContent=s.tag;$("sigCat").textContent=item.cat;$("sigName").textContent=item.name;$("sigDesc").textContent=item.desc;$("sigPrice").textContent=rs(item.price);arch.classList.remove("swap")},animate?220:0);
+ $("sigDots").innerHTML=SIGNATURES.map((_,i)=>`<button class="dot${i===sigIdx?" on":""}" data-i="${i}" aria-label="Signature ${i+1}"></button>`).join("");
+ document.querySelectorAll("#sigDots .dot").forEach(d=>d.onclick=()=>{sigIdx=+d.dataset.i;renderSig();restartSig()});
+}
+function sigStep(d){sigIdx=(sigIdx+d+SIGNATURES.length)%SIGNATURES.length;renderSig();restartSig()}
+function restartSig(){if(sigTimer)clearInterval(sigTimer);sigTimer=setInterval(()=>{sigIdx=(sigIdx+1)%SIGNATURES.length;renderSig()},5200)}
+$("sigPrev").onclick=()=>sigStep(-1);$("sigNext").onclick=()=>sigStep(1);
+let touchX=null;$("sigArch").addEventListener("touchstart",e=>touchX=e.touches[0].clientX,{passive:true});
+$("sigArch").addEventListener("touchend",e=>{if(touchX===null)return;const dx=e.changedTouches[0].clientX-touchX;if(Math.abs(dx)>42)sigStep(dx<0?1:-1);touchX=null},{passive:true});
+$("sigOrder").onclick=()=>openOrder(sigItem().item.id);
+$("sigAdd").onclick=()=>addToCart(sigItem().item.id,1);
+/* ---------- deals & reviews ---------- */
+function renderDeals(){$("offerGrid").innerHTML=DEALS.map(d=>`<article class="offer"><div class="eyebrow">${esc(d.title)}</div><div class="pct">${esc(d.pct)}</div><p>${esc(d.text)}</p></article>`).join("")}
+$("reviewGrid").innerHTML=REVIEWS.map(r=>`<article class="review"><div class="stars">★★★★★</div><p>“${esc(r.text)}”</p><small><b>${esc(r.name)}</b> · ${esc(r.src)}</small></article>`).join("");
+/* ---------- menu ---------- */
+function cats(){return["All",...new Set(MENU.map(m=>m.cat))]}
+function renderTabs(){$("tabs").innerHTML=cats().map(c=>`<button class="tab${c===activeCat?" on":""}" data-cat="${esc(c)}">${esc(c)}</button>`).join("");
+ document.querySelectorAll("#tabs .tab").forEach(t=>t.onclick=()=>{activeCat=t.dataset.cat;renderTabs();renderMenu()})}
+function cart(){try{const c=JSON.parse(localStorage.getItem("cf-cart")||"null");if(c&&Date.now()-c.at<2*3600*1000)return c.items}catch(e){}return[]}
+function saveCart(items){try{localStorage.setItem("cf-cart",JSON.stringify({at:Date.now(),items:items}))}catch(e){}updateCartBadge();refreshCardButtons()}
+function cartQty(id){const f=cart().find(i=>i.id===id);return f?f.qty:0}
+function updateCartBadge(){const n=cart().reduce((a,i)=>a+i.qty,0);$("cartCount").hidden=!n;$("cartCount").textContent=n}
+function renderMenu(){const q=searchQ.trim().toLowerCase();
+ const list=MENU.filter(m=>(activeCat==="All"||m.cat===activeCat)&&(!q||(m.name+" "+m.desc+" "+m.cat).toLowerCase().includes(q)));
+ $("menuCount").textContent=list.length+" dish"+(list.length===1?"":"es")+(activeCat==="All"?" · full menu":" · "+activeCat);
+ $("menuGrid").innerHTML=list.map(m=>`<article class="card"><div class="pic" data-order="${esc(m.id)}"><img loading="lazy" src="${esc(m.img)}" alt="${esc(m.name)}"></div>
+ <div class="cardBody"><h3>${esc(m.name)}</h3><p>${esc(m.desc)}</p><div class="priceRow"><span class="price">${rs(m.price)}</span></div>
+ <div class="cardBtns"><button class="btn small" data-order="${esc(m.id)}">Order</button><button class="btn small ghost" data-add="${esc(m.id)}">${cartQty(m.id)?"In Cart ("+cartQty(m.id)+")":"Add to Cart"}</button></div></div></article>`).join("")||`<p class="note">Nothing matched that craving. Try “snapper” or “pudding”.</p>`;
+ document.querySelectorAll("[data-order]").forEach(el=>el.onclick=()=>openOrder(el.dataset.order));
+ document.querySelectorAll("[data-add]").forEach(el=>el.onclick=()=>{if(cartQty(el.dataset.add)){renderCart();openDrawer("cartDrawer")}else addToCart(el.dataset.add,1)});
+}
+function refreshCardButtons(){document.querySelectorAll("[data-add]").forEach(el=>{const q=cartQty(el.dataset.add);el.textContent=q?"In Cart ("+q+")":"Add to Cart"})}
+$("search").addEventListener("input",e=>{searchQ=e.target.value;renderMenu()});
+function addToCart(id,qty){const items=cart();const f=items.find(i=>i.id===id);if(f)f.qty+=qty;else items.push({id:id,qty:qty});saveCart(items);const m=MENU.find(x=>x.id===id);toast((m?m.name:"Item")+" added to cart")}
+function cartLines(){return cart().map(i=>{const m=MENU.find(x=>x.id===i.id);return m?{...m,qty:i.qty}:null}).filter(Boolean)}
+function totals(lines,type){const sub=lines.reduce((a,l)=>a+l.price*l.qty,0);const del=type==="delivery"&&sub>0?Number(SETTINGS.deliveryCharge||0):0;return{sub:sub,del:del,grand:sub+del}}
+function renderCart(){const lines=cartLines();
+ $("cartItems").innerHTML=lines.length?lines.map(l=>`<div class="cartItem"><img src="${esc(l.img)}" alt=""><div style="flex:1"><b>${esc(l.name)}</b><div style="color:var(--muted);font-size:.88rem">${rs(l.price)} each</div>
+ <span class="qty"><button data-dec="${esc(l.id)}">−</button><b>${l.qty}</b><button data-inc="${esc(l.id)}">+</button></span> <button class="miniBtn danger" data-rem="${esc(l.id)}">Remove</button></div><b>${rs(l.price*l.qty)}</b></div>`).join(""):`<p class="note">Your cart is empty. The carpaccio is judging you, gently.</p>`;
+ document.querySelectorAll("[data-inc]").forEach(b=>b.onclick=()=>{const it=cart();it.find(i=>i.id===b.dataset.inc).qty++;saveCart(it);renderCart()});
+ document.querySelectorAll("[data-dec]").forEach(b=>b.onclick=()=>{let it=cart();const f=it.find(i=>i.id===b.dataset.dec);f.qty--;if(f.qty<1)it=it.filter(i=>i.id!==f.id);saveCart(it);renderCart()});
+ document.querySelectorAll("[data-rem]").forEach(b=>b.onclick=()=>{saveCart(cart().filter(i=>i.id!==b.dataset.rem));renderCart()});
+ $("cartAddressField").style.display=cartType==="delivery"?"flex":"none";renderCartTotals();
+}
+function renderCartTotals(){const t=totals(cartLines(),cartType);$("cartSubtotal").textContent=rs(t.sub);$("cartDelivery").textContent=cartType==="delivery"?rs(t.del):"Pickup";$("cartTotal").textContent=rs(t.grand)}
+function segWire(id,fn){document.querySelectorAll("#"+id+" button").forEach(b=>b.onclick=()=>{document.querySelectorAll("#"+id+" button").forEach(x=>x.classList.remove("on"));b.classList.add("on");fn(b.dataset.type)})}
+segWire("cartTypeSeg",t=>{cartType=t;renderCart()});
+segWire("omTypeSeg",t=>{omType=t;$("omAddressField").style.display=t==="delivery"?"flex":"none";omTotals()});
+/* ---------- ordering ---------- */
+function openOrder(id){omItem=MENU.find(m=>m.id===id);if(!omItem)return;omQty=1;hideAlert("omAlert");
+ $("omTitle").textContent="Order";$("omSub").textContent=omItem.cat;$("omImg").src=omItem.img;$("omName").textContent=omItem.name;$("omDesc").textContent=omItem.desc;$("omUnit").textContent=rs(omItem.price);
+ $("omAddressField").style.display=omType==="delivery"?"flex":"none";omTotals();openModal("orderModal")}
+function omTotals(){$("omQty").textContent=omQty;if(!omItem)return;const t=totals([{...omItem,qty:omQty}],omType);$("omItemsTotal").textContent=rs(t.sub);$("omDelivery").textContent=omType==="delivery"?rs(t.del):"Pickup";$("omGrand").textContent=rs(t.grand)}
+$("omMinus").onclick=()=>{omQty=Math.max(1,omQty-1);omTotals()};
+$("omPlus").onclick=()=>{omQty=Math.min(50,omQty+1);omTotals()};
+$("omAddCart").onclick=()=>{addToCart(omItem.id,omQty);closeAll()};
+function validateOrder(lines,type,name,phone,address,alertId){
+ if(!SETTINGS.open){showAlert(alertId,"Café Flo is currently paused for online orders. Please call (021) 35830018.");return false}
+ if(!lines.length){showAlert(alertId,"Your cart is empty.");return false}
+ if(!name.trim()||!phone.trim()){showAlert(alertId,"Please add your name and phone number.");return false}
+ if(type==="delivery"&&!address.trim()){showAlert(alertId,"Please add your delivery address.");return false}
+ const t=totals(lines,type);
+ if(SETTINGS.minOrder>0&&t.sub<SETTINGS.minOrder){showAlert(alertId,"Minimum order is "+rs(SETTINGS.minOrder)+". Add "+rs(SETTINGS.minOrder-t.sub)+" more.");return false}
+ return true}
+function myOrderIds(){try{return JSON.parse(localStorage.getItem("cf-my-orders")||"[]")}catch(e){return[]}}
+function rememberMyOrder(id){const ids=myOrderIds();if(!ids.includes(id))ids.unshift(id);try{localStorage.setItem("cf-my-orders",JSON.stringify(ids.slice(0,30)))}catch(e){}}
+async function createOrder(lines,type,name,phone,address,note){
+ const t=totals(lines,type);
+ const order={id:"CF-"+Math.floor(1000+Math.random()*9000),createdAt:new Date().toISOString(),status:"new",type:type,name:name.trim(),phone:phone.trim(),address:type==="delivery"?address.trim():"",note:(note||"").trim(),
+  items:lines.map(l=>({id:l.id,name:l.name,price:l.price,qty:l.qty})),subtotal:t.sub,delivery:t.del,total:t.grand,deliveryMinutes:Number(SETTINGS.deliveryMinutes||45),cancelReason:""};
+ const existing=await sbGet("orders");ORDERS=Array.isArray(existing)?existing:[];
+ ORDERS.unshift(order);ORDERS=ORDERS.slice(0,200);
+ await sbSet("orders",ORDERS);
+ rememberMyOrder(order.id);return order}
+async function placeOrder(lines,type,name,phone,address,note,alertId,btn){
+ if(!validateOrder(lines,type,name,phone,address,alertId))return null;
+ btn.disabled=true;const old=btn.textContent;btn.textContent="Placing order…";
+ try{const order=await createOrder(lines,type,name,phone,address,note);
+  closeAll();$("placedText").innerHTML="Order <b>"+esc(order.id)+"</b> · "+rs(order.total)+"<br>Estimated "+(type==="delivery"?"delivery":"pickup")+" in about "+order.deliveryMinutes+" minutes. Café Flo may call to confirm.";
+  openModal("placedModal");return order;
+ }catch(e){showAlert(alertId,"Order could not be saved. Please call (021) 35830018.");return null}
+ finally{btn.disabled=false;btn.textContent=old}}
+$("omPlace").onclick=async e=>{await placeOrder([{...omItem,qty:omQty}],omType,$("omNameF").value,$("omPhone").value,$("omAddress").value,$("omNote").value,"omAlert",e.currentTarget)};
+$("cartWebsiteOrder").onclick=async e=>{const o=await placeOrder(cartLines(),cartType,$("cartName").value,$("cartPhone").value,$("cartAddress").value,$("cartNote").value,"cartAlert",e.currentTarget);if(o)saveCart([])};
+function whatsappOrder(lines,type,name,phone,address,note,alertId){
+ if(!validateOrder(lines,type,name,phone,address,alertId))return;
+ const num=String(SETTINGS.whatsapp||"").replace(/\D/g,"");
+ if(!num){showAlert(alertId,"WhatsApp ordering number is not confirmed yet. Please place a website order or call (021) 35830018.");return}
+ const t=totals(lines,type);
+ const text=["Assalamualaikum Café Flo, I would like to order:","",...lines.map(l=>`• ${l.name} x${l.qty} — ${rs(l.price*l.qty)}`),"",`Type: ${type}`,`Items: ${rs(t.sub)}`,`Delivery: ${rs(t.del)}`,`Total: ${rs(t.grand)}`,"",`Name: ${name}`,`Phone: ${phone}`,type==="delivery"?`Address: ${address}`:"",note?`Note: ${note}`:""].filter(Boolean).join("\n");
+ window.open("https://wa.me/"+num+"?text="+encodeURIComponent(text),"_blank")}
+$("omWhatsApp").onclick=()=>whatsappOrder([{...omItem,qty:omQty}],omType,$("omNameF").value,$("omPhone").value,$("omAddress").value,$("omNote").value,"omAlert");
+$("cartWhatsAppOrder").onclick=()=>whatsappOrder(cartLines(),cartType,$("cartName").value,$("cartPhone").value,$("cartAddress").value,$("cartNote").value,"cartAlert");
+$("placedTrack").onclick=()=>{closeAll();$("trackBtn").click()};
+/* ---------- tracking (own device only) ---------- */
+const STATUS_LABEL={new:"Received",preparing:"Preparing",onway:"On the way",delivered:"Delivered",cancelled:"Cancelled"};
+function remainingText(o){if(o.status==="delivered")return"Delivered";if(o.status==="cancelled")return"Cancelled";
+ const end=new Date(o.createdAt).getTime()+(o.deliveryMinutes||45)*60000;const ms=end-Date.now();
+ if(ms<=0)return"Arriving any moment";const m=Math.floor(ms/60000),s=Math.floor(ms%60000/1000);return m+":"+String(s).padStart(2,"0")+" remaining"}
+function orderLinesHtml(o){return o.items.map(i=>`<div class="totRow"><span>${esc(i.name)} × ${i.qty}</span><span>${rs(i.price*i.qty)}</span></div>`).join("")+
+ `<div class="totRow"><span>Delivery</span><span>${rs(o.delivery)}</span></div><div class="totRow grand"><span>Total</span><span>${rs(o.total)}</span></div>`}
+async function renderTrack(quiet){
+ const ids=myOrderIds();
+ if(!ids.length){$("trackList").innerHTML=`<p class="note">No orders from this device yet. Place an order and it will appear here.</p>`;$("trackDetail").innerHTML="";return}
+ if(!quiet)$("trackList").innerHTML=`<p class="note">Loading your orders…</p>`;
+ const existing=await sbGet("orders");if(Array.isArray(existing))ORDERS=existing;
+ const mine=ORDERS.filter(o=>ids.includes(o.id));
+ $("trackList").innerHTML=mine.length?mine.map(o=>`<div class="orderCard"><div style="display:flex;justify-content:space-between;gap:.6rem;flex-wrap:wrap"><b>${esc(o.id)}</b><span class="pill ${esc(o.status)}">${STATUS_LABEL[o.status]||esc(o.status)}</span></div>
+ <div style="color:var(--muted);font-size:.9rem">${new Date(o.createdAt).toLocaleString()} · ${esc(o.type)} · ${remainingText(o)}</div>${orderLinesHtml(o)}
+ ${o.status==="cancelled"&&o.cancelReason?`<p class="note">Reason: ${esc(o.cancelReason)}</p>`:""}</div>`).join(""):`<p class="note">Your orders could not be loaded. Please call (021) 35830018.</p>`;
+ checkCustomerPopups(mine);
+}
+function popupFlag(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function setPopupFlag(k){try{localStorage.setItem(k,"1")}catch(e){}}
+function checkCustomerPopups(mine){
+ if(isAdminLoggedIn()&&$("adminModal").classList.contains("show"))return;
+ for(const o of mine){
+  if(o.status==="cancelled"&&!popupFlag("cf-cancel-seen-"+o.id)){setPopupFlag("cf-cancel-seen-"+o.id);
+   $("cancelledText").innerHTML="Order <b>"+esc(o.id)+"</b> was cancelled."+(o.cancelReason?"<br>Reason: "+esc(o.cancelReason):"")+"<br>Sorry for the inconvenience — please place another order or call us.";
+   openModal("cancelledModal");setTimeout(()=>{if($("cancelledModal").classList.contains("show"))closeAll()},9000);return}
+  if(o.status==="delivered"&&!popupFlag("cf-enjoy-seen-"+o.id)){setPopupFlag("cf-enjoy-seen-"+o.id);openModal("enjoyModal");return}
+ }}
+$("copyReviewBtn").onclick=async()=>{const text="Wonderful French fine dining at Café Flo Clifton — beautiful garden terrace, great food and warm service. Highly recommended!";
+ try{await navigator.clipboard.writeText(text);toast("Review copied — paste it on Google")}catch(e){toast("Opening Google reviews")}
+ window.open("https://www.google.com/maps/search/?api=1&query=Cafe+Flo+Clifton+Karachi","_blank");closeAll()};
+/* ---------- reservations ---------- */
+(function(){const sel=$("resTime");let opts="";for(let h=12;h<24;h++){for(const m of[0,30]){const hh=h%12===0?12:h%12;const ap=h<12?"AM":"PM";const label=hh+":"+String(m).padStart(2,"0")+" "+ap;opts+=`<option>${label}</option>`}}
+ sel.innerHTML=opts;const d=new Date();$("resDate").min=d.toISOString().slice(0,10);$("resDate").value=d.toISOString().slice(0,10)})();
+$("reserveForm").addEventListener("submit",async e=>{e.preventDefault();hideAlert("resAlert");
+ const btn=e.target.querySelector("button[type=submit]");btn.disabled=true;btn.textContent="Sending request…";
+ const res={id:"RES-"+Math.floor(1000+Math.random()*9000),createdAt:new Date().toISOString(),status:"new",name:$("resName").value.trim(),phone:$("resPhone").value.trim(),date:$("resDate").value,time:$("resTime").value,guests:$("resGuests").value,area:$("resArea").value,occasion:$("resOccasion").value,note:$("resNote").value.trim()};
+ try{const existing=await sbGet("reservations");RESERVATIONS=Array.isArray(existing)?existing:[];RESERVATIONS.unshift(res);RESERVATIONS=RESERVATIONS.slice(0,200);await sbSet("reservations",RESERVATIONS);
+  showAlert("resAlert","Merci, "+res.name.split(" ")[0]+"! Reservation request "+res.id+" sent for "+res.date+" at "+res.time+" ("+res.guests+" guests, "+res.area+"). Café Flo will confirm by phone.",true);
+  e.target.reset();$("resDate").value=new Date().toISOString().slice(0,10);
+ }catch(err){showAlert("resAlert","Request could not be sent. Please call (021) 35830018 to reserve.")}
+ btn.disabled=false;btn.textContent="Send Reservation Request"});
+/* ---------- admin auth (per-device demo lock, salted hash) ---------- */
+function makeSalt(){const a=new Uint8Array(16);crypto.getRandomValues(a);return[...a].map(b=>b.toString(16).padStart(2,"0")).join("")}
+async function hashCred(salt,user,pass){const data=new TextEncoder().encode(salt+"|"+user.trim().toLowerCase()+"|"+pass);const buf=await crypto.subtle.digest("SHA-256",data);return[...new Uint8Array(buf)].map(b=>b.toString(16).padStart(2,"0")).join("")}
+function adminCred(){try{return JSON.parse(localStorage.getItem("cf-admin-cred")||"null")}catch(e){return null}}
+function isAdminLoggedIn(){try{return sessionStorage.getItem("cf-admin")==="1"}catch(e){return false}}
+$("adminLoginBtn").onclick=()=>{closeAll();if(isAdminLoggedIn()){openAdmin();return}
+ const cred=adminCred();hideAlert("authAlert");$("authUser").value="";$("authPass").value="";$("authPass2").value="";
+ if(cred){$("authTitle").textContent="Admin Login";$("authIntro").textContent="Enter the owner username and password set on this device.";$("authPass2Field").hidden=true;$("authSubmit").textContent="Login"}
+ else{$("authTitle").textContent="Set Up Admin";$("authIntro").textContent="First time here: the owner sets their own username and password for this device. Keep it safe — there is no recovery in this demo lock.";$("authPass2Field").hidden=false;$("authSubmit").textContent="Create Admin Login"}
+ openModal("adminAuthModal")};
+$("authSubmit").onclick=async()=>{const user=$("authUser").value.trim(),pass=$("authPass").value;const cred=adminCred();
+ if(user.length<3||pass.length<6){showAlert("authAlert","Username needs 3+ characters and password 6+ characters.");return}
+ if(!cred){if(pass!==$("authPass2").value){showAlert("authAlert","Passwords do not match.");return}
+  const salt=makeSalt();const hash=await hashCred(salt,user,pass);
+  try{localStorage.setItem("cf-admin-cred",JSON.stringify({user:user,salt:salt,hash:hash}))}catch(e){}
+  try{sessionStorage.setItem("cf-admin","1")}catch(e){}closeAll();openAdmin();toast("Admin login created");return}
+ const hash=await hashCred(cred.salt,user,pass);
+ if(user.toLowerCase()!==cred.user.toLowerCase()||hash!==cred.hash){showAlert("authAlert","Wrong username or password.");return}
+ try{sessionStorage.setItem("cf-admin","1")}catch(e){}closeAll();openAdmin()};
+$("adminLogoutBtn").onclick=()=>{try{sessionStorage.removeItem("cf-admin")}catch(e){}exitEditMode();closeAll();toast("Admin logged out")};
+/* ---------- admin panel ---------- */
+function openAdmin(){openModal("adminModal");renderAdmin();startAdminPolling()}
+document.querySelectorAll("#adminTabs button").forEach(b=>b.onclick=()=>{adminTab=b.dataset.tab;document.querySelectorAll("#adminTabs button").forEach(x=>x.classList.toggle("on",x===b));renderAdmin()});
+function startAdminPolling(){stopAdminPolling();adminTimer=setInterval(async()=>{if(!$("adminModal").classList.contains("show"))return;await pullAdminData(true);if(adminTab==="orders"||adminTab==="reservations")renderAdmin()},15000)}
+function stopAdminPolling(){if(adminTimer){clearInterval(adminTimer);adminTimer=null}}
+async function pullAdminData(alertNew){
+ const[o,r]=await Promise.all([sbGet("orders"),sbGet("reservations")]);
+ if(Array.isArray(o)){if(alertNew&&knownOrderIds){const fresh=o.filter(x=>!knownOrderIds.includes(x.id)&&x.status==="new");if(fresh.length)adminAlert("🔔 New order "+fresh[0].id+" · "+rs(fresh[0].total)+" · "+fresh[0].name)}ORDERS=o;knownOrderIds=o.map(x=>x.id)}
+ if(Array.isArray(r)){if(alertNew&&knownResIds){const fresh=r.filter(x=>!knownResIds.includes(x.id)&&x.status==="new");if(fresh.length)adminAlert("🔔 New reservation "+fresh[0].id+" · "+fresh[0].date+" "+fresh[0].time)}RESERVATIONS=r;knownResIds=r.map(x=>x.id)}
+ const no=ORDERS.filter(x=>x.status==="new").length,nr=RESERVATIONS.filter(x=>x.status==="new").length;
+ $("ordersBadge").textContent=no?"("+no+")":"";$("resBadge").textContent=nr?"("+nr+")":"";
+}
+function adminAlert(msg){const b=$("adminBanner");b.textContent=msg;b.classList.add("show");chime();setTimeout(()=>b.classList.remove("show"),8000)}
+function chime(){try{const ctx=new(window.AudioContext||window.webkitAudioContext)();[880,1174,1568].forEach((f,i)=>{const o=ctx.createOscillator(),g=ctx.createGain();o.frequency.value=f;o.type="sine";g.gain.setValueAtTime(.18,ctx.currentTime+i*.16);g.gain.exponentialRampToValueAtTime(.001,ctx.currentTime+i*.16+.5);o.connect(g).connect(ctx.destination);o.start(ctx.currentTime+i*.16);o.stop(ctx.currentTime+i*.16+.55)})}catch(e){}}
+async function renderAdmin(){await pullAdminData(false);const body=$("adminBody");
+ if(adminTab==="orders")return renderAdminOrders(body);
+ if(adminTab==="reservations")return renderAdminReservations(body);
+ if(adminTab==="menu")return renderAdminMenu(body);
+ if(adminTab==="deals")return renderAdminDeals(body);
+ return renderAdminSettings(body)}
+function renderAdminOrders(body){
+ body.innerHTML=ORDERS.length?ORDERS.map(o=>`<div class="orderCard"><div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem"><b>${esc(o.id)}</b><span class="pill ${esc(o.status)}">${STATUS_LABEL[o.status]||esc(o.status)}</span></div>
+ <div style="color:var(--muted);font-size:.9rem">${new Date(o.createdAt).toLocaleString()} · ${esc(o.type)} · ${esc(o.name)} · ${esc(o.phone)}${o.address?" · "+esc(o.address):""}${o.note?" · Note: "+esc(o.note):""}</div>
+ ${orderLinesHtml(o)}${o.status==="cancelled"&&o.cancelReason?`<p class="note">Cancel reason: ${esc(o.cancelReason)}</p>`:""}
+ <div style="display:flex;gap:.45rem;flex-wrap:wrap;margin-top:.7rem">
+ ${["preparing","onway","delivered"].map(s=>`<button class="miniBtn" data-status="${s}" data-id="${esc(o.id)}" ${o.status===s||o.status==="cancelled"||o.status==="delivered"?"disabled":""}>${STATUS_LABEL[s]}</button>`).join("")}
+ <button class="miniBtn danger" data-cancel="${esc(o.id)}" ${o.status==="cancelled"||o.status==="delivered"?"disabled":""}>Cancel Order</button></div></div>`).join("")
+ :`<p class="note">No orders yet. New website orders will appear here automatically.</p>`;
+ body.querySelectorAll("[data-status]").forEach(b=>b.onclick=()=>setOrderStatus(b.dataset.id,b.dataset.status));
+ body.querySelectorAll("[data-cancel]").forEach(b=>b.onclick=()=>{const reason=prompt("Cancel reason (customer will see this):");if(reason===null)return;if(!reason.trim()){toast("Cancel reason is required");return}setOrderStatus(b.dataset.cancel,"cancelled",reason.trim())});
+}
+async function setOrderStatus(id,status,reason){const existing=await sbGet("orders");if(Array.isArray(existing))ORDERS=existing;
+ const o=ORDERS.find(x=>x.id===id);if(!o)return;o.status=status;if(reason)o.cancelReason=reason;
+ await sbSet("orders",ORDERS);knownOrderIds=ORDERS.map(x=>x.id);renderAdmin();toast(id+" → "+STATUS_LABEL[status])}
+function renderAdminReservations(body){
+ body.innerHTML=RESERVATIONS.length?RESERVATIONS.map(r=>`<div class="orderCard"><div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem"><b>${esc(r.id)} · ${esc(r.date)} ${esc(r.time)}</b><span class="pill ${r.status==="new"?"new":r.status==="confirmed"?"delivered":"cancelled"}">${esc(r.status)}</span></div>
+ <div style="color:var(--muted);font-size:.92rem">${esc(r.name)} · ${esc(r.phone)} · ${esc(r.guests)} guests · ${esc(r.area)}${r.occasion?" · "+esc(r.occasion):""}${r.note?" · "+esc(r.note):""}</div>
+ <div style="display:flex;gap:.45rem;margin-top:.7rem"><button class="miniBtn" data-res="confirmed" data-id="${esc(r.id)}">Confirm</button><button class="miniBtn danger" data-res="declined" data-id="${esc(r.id)}">Decline</button><a class="miniBtn" href="tel:${esc(r.phone)}">Call Guest</a></div></div>`).join("")
+ :`<p class="note">No reservation requests yet.</p>`;
+ body.querySelectorAll("[data-res]").forEach(b=>b.onclick=async()=>{const existing=await sbGet("reservations");if(Array.isArray(existing))RESERVATIONS=existing;const r=RESERVATIONS.find(x=>x.id===b.dataset.id);if(r)r.status=b.dataset.res;await sbSet("reservations",RESERVATIONS);knownResIds=RESERVATIONS.map(x=>x.id);renderAdmin()});
+}
+function renderAdminMenu(body){
+ body.innerHTML=`<p class="note" style="margin:0 0 .8rem">Edit name, description, price or category. Save publishes to the customer menu.</p>
+ <div style="display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1rem"><button class="btn small" id="saveMenuBtn">Save Menu</button><button class="btn small ghost" id="addItemBtn">+ Add Item</button><button class="btn small ghost" id="resetMenuBtn">Reset to Original Menu</button></div>
+ <div id="adminMenuRows">${MENU.map((m,i)=>`<div class="adminRow" data-row="${i}"><img src="${esc(m.img)}" alt="">
+ <input data-f="name" value="${esc(m.name)}" aria-label="Name">
+ <textarea data-f="desc" rows="2" aria-label="Description">${esc(m.desc)}</textarea>
+ <span style="display:grid;gap:.35rem"><input data-f="price" type="number" min="0" value="${m.price}" aria-label="Price"><input data-f="cat" value="${esc(m.cat)}" aria-label="Category"></span>
+ <span style="display:grid;gap:.35rem"><label class="miniBtn" style="text-align:center">Picture<input type="file" accept="image/*" data-pic="${i}" hidden></label><button class="miniBtn danger" data-del="${i}">Delete</button></span></div>`).join("")}</div>`;
+ body.querySelectorAll("[data-del]").forEach(b=>b.onclick=()=>{MENU.splice(+b.dataset.del,1);renderAdminMenu(body)});
+ body.querySelectorAll("[data-pic]").forEach(inp=>inp.onchange=()=>{const f=inp.files[0];if(!f)return;if(f.size>900000){toast("Picture too large — use under 900KB");return}
+  const rd=new FileReader();rd.onload=()=>{MENU[+inp.dataset.pic].img=rd.result;renderAdminMenu(body)};rd.readAsDataURL(f)});
+ $("addItemBtn").onclick=()=>{MENU.unshift({id:"item-"+Date.now(),cat:"Starters",name:"New Dish",desc:"Describe it beautifully.",price:1000,img:"assets/sig-carpaccio.webp"});renderAdminMenu(body)};
+ $("resetMenuBtn").onclick=()=>{if(confirm("Reset menu to the original Café Flo menu?")){MENU=clone(DEFAULT_MENU);renderAdminMenu(body)}};
+ $("saveMenuBtn").onclick=async e=>{document.querySelectorAll("#adminMenuRows [data-row]").forEach(row=>{const i=+row.dataset.row;row.querySelectorAll("[data-f]").forEach(f=>{MENU[i][f.dataset.f]=f.dataset.f==="price"?Number(f.value||0):f.value})});
+  e.currentTarget.disabled=true;await sbSet("menu",MENU);renderTabs();renderMenu();renderSig(false);e.currentTarget.disabled=false;toast("Menu saved — live on customer site")};
+}
+function renderAdminDeals(body){
+ body.innerHTML=`<p class="note" style="margin:0 0 .8rem">Offers shown on the website. Keep bank terms honest.</p>
+ <div style="display:flex;gap:.5rem;margin-bottom:1rem"><button class="btn small" id="saveDealsBtn">Save Deals</button><button class="btn small ghost" id="addDealBtn">+ Add Deal</button></div>
+ ${DEALS.map((d,i)=>`<div class="adminRow" data-drow="${i}" style="grid-template-columns:1fr 1fr 2fr auto"><input data-f="title" value="${esc(d.title)}"><input data-f="pct" value="${esc(d.pct)}"><textarea data-f="text" rows="2">${esc(d.text)}</textarea><button class="miniBtn danger" data-ddel="${i}">Delete</button></div>`).join("")}`;
+ body.querySelectorAll("[data-ddel]").forEach(b=>b.onclick=()=>{DEALS.splice(+b.dataset.ddel,1);renderAdminDeals(body)});
+ $("addDealBtn").onclick=()=>{DEALS.push({id:"deal-"+Date.now(),title:"New Offer",pct:"Special",text:"Terms apply."});renderAdminDeals(body)};
+ $("saveDealsBtn").onclick=async e=>{document.querySelectorAll("[data-drow]").forEach(row=>{const i=+row.dataset.drow;row.querySelectorAll("[data-f]").forEach(f=>DEALS[i][f.dataset.f]=f.value)});
+  e.currentTarget.disabled=true;await sbSet("deals",DEALS);renderDeals();e.currentTarget.disabled=false;toast("Deals saved")};
+}
+function renderAdminSettings(body){
+ body.innerHTML=`<div class="formGrid">
+ <div class="field"><label>Delivery time (minutes)</label><input id="setMinutes" type="number" min="5" value="${SETTINGS.deliveryMinutes}"></div>
+ <div class="field"><label>Delivery charge (Rs)</label><input id="setCharge" type="number" min="0" value="${SETTINGS.deliveryCharge}"></div>
+ <div class="field"><label>Minimum order (Rs, 0 = none)</label><input id="setMin" type="number" min="0" value="${SETTINGS.minOrder}"></div>
+ <div class="field"><label>WhatsApp ordering number</label><input id="setWhats" value="${esc(SETTINGS.whatsapp||"")}" placeholder="923xxxxxxxxx (confirm first)"></div>
+ <div class="field full"><label>Announcement bar</label><input id="setAnnounce" value="${esc(SETTINGS.announcement||"")}"></div>
+ <div class="field full"><label>Online ordering</label><div class="seg" id="setOpenSeg"><button data-v="1" class="${SETTINGS.open?"on":""}">Open</button><button data-v="0" class="${SETTINGS.open?"":"on"}">Paused</button></div></div>
+ </div>
+ <button class="btn" id="saveSettingsBtn" style="margin-top:1rem">Save Settings</button>
+ <p class="note">Delivery charge/minimum are demo defaults until Café Flo confirms theirs. Add the WhatsApp number only after the restaurant confirms it.</p>`;
+ let openVal=SETTINGS.open;
+ body.querySelectorAll("#setOpenSeg button").forEach(b=>b.onclick=()=>{openVal=b.dataset.v==="1";body.querySelectorAll("#setOpenSeg button").forEach(x=>x.classList.toggle("on",x===b))});
+ $("saveSettingsBtn").onclick=async e=>{SETTINGS={deliveryMinutes:Number($("setMinutes").value||45),deliveryCharge:Number($("setCharge").value||0),minOrder:Number($("setMin").value||0),whatsapp:$("setWhats").value.trim(),announcement:$("setAnnounce").value.trim(),open:openVal};
+  e.currentTarget.disabled=true;await sbSet("settings",SETTINGS);applySettings();e.currentTarget.disabled=false;toast("Settings saved")};
+}
+/* ---------- on-page edit mode (admin only) ---------- */
+function enterEditMode(){if(!isAdminLoggedIn())return;closeAll();document.body.classList.add("editing");$("editBar").classList.add("show");
+ document.querySelectorAll("[data-edit]").forEach(el=>el.contentEditable="true");window.scrollTo({top:0,behavior:"smooth"});toast("Edit mode: tap dashed text to change it")}
+function exitEditMode(){document.body.classList.remove("editing");$("editBar").classList.remove("show");document.querySelectorAll("[data-edit]").forEach(el=>el.contentEditable="false")}
+$("editToggleBtn").onclick=enterEditMode;
+$("editExitBtn").onclick=()=>{exitEditMode();applyContent()};
+$("editSaveBtn").onclick=async()=>{document.querySelectorAll("[data-edit]").forEach(el=>CONTENT[el.getAttribute("data-edit")]=el.textContent.trim());
+ await sbSet("content",CONTENT);exitEditMode();toast("Website text saved — live for customers")};
+/* ---------- init ---------- */
+renderTabs();renderMenu();renderDeals();renderSig(false);restartSig();updateCartBadge();applySettings();
+pullConfig();
+setInterval(()=>{if(!document.hidden)checkCustomerPopups(ORDERS.filter(o=>myOrderIds().includes(o.id)))},30000);
+sbGet("orders").then(o=>{if(Array.isArray(o)){ORDERS=o;checkCustomerPopups(o.filter(x=>myOrderIds().includes(x.id)))}});
+</script>
+</body>
+</html>
