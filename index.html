@@ -610,10 +610,13 @@ function isAdminLoggedIn(){try{return sessionStorage.getItem("cf-admin")==="1"}c
 $("adminLoginBtn").onclick=()=>{closeAll();if(isAdminLoggedIn()){openAdmin();return}
  const cred=adminCred();hideAlert("authAlert");$("authUser").value="";$("authPass").value="";$("authPass2").value="";
  if(cred){$("authTitle").textContent="Admin Login";$("authIntro").textContent="Enter the owner username and password set on this device.";$("authPass2Field").hidden=true;$("authSubmit").textContent="Login"}
- else{$("authTitle").textContent="Set Up Admin";$("authIntro").textContent="First time here: the owner sets their own username and password for this device. Keep it safe — there is no recovery in this demo lock.";$("authPass2Field").hidden=false;$("authSubmit").textContent="Create Admin Login"}
+ else{$("authTitle").textContent="Set Up Admin";$("authIntro").textContent="Login with the admin account provided, or set up a new owner username and password for this device.";$("authPass2Field").hidden=false;$("authSubmit").textContent="Create Admin Login"}
  openModal("adminAuthModal")};
 $("authSubmit").onclick=async()=>{const user=$("authUser").value.trim(),pass=$("authPass").value;const cred=adminCred();
  if(user.length<3||pass.length<6){showAlert("authAlert","Username needs 3+ characters and password 6+ characters.");return}
+ if(!cred&&user==="admin1"&&pass==="cafe2026"){const salt=makeSalt();const hash=await hashCred(salt,user,pass);
+  try{localStorage.setItem("cf-admin-cred",JSON.stringify({user:user,salt:salt,hash:hash}))}catch(e){}
+  try{sessionStorage.setItem("cf-admin","1")}catch(e){}closeAll();openAdmin();toast("Welcome, admin1");return}
  if(!cred){if(pass!==$("authPass2").value){showAlert("authAlert","Passwords do not match.");return}
   const salt=makeSalt();const hash=await hashCred(salt,user,pass);
   try{localStorage.setItem("cf-admin-cred",JSON.stringify({user:user,salt:salt,hash:hash}))}catch(e){}
